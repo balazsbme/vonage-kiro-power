@@ -1,0 +1,42 @@
+skills/sample-code-execution/references/error-recovery-and-report.md
+  s_5a0ef0620787ab::t_6f3ea6156d3679 1-144
+README.md
+  s_5a0ef0620787ab::t_92f1e23858169b 19
+  s_5a0ef0620787ab::t_0f94dc3621b9b4 179-201
+  s_5a0ef0620787ab::t_e95713b6262772 56-63
+test/sample-code-execution.test.mjs
+  s_5a0ef0620787ab::t_d99da0ec19558d 68-79,147,150,198,211
+  s_5a0ef0620787ab::t_2610aec178946f 65-67
+  s_5a0ef0620787ab::t_e0abe18f5e4049 80-82,144-146
+  s_5a0ef0620787ab::t_3489ebc6588af4 148-149
+  s_5a0ef0620787ab::t_dd45b9b16a6fa5 151-153,195-197
+  s_5a0ef0620787ab::t_5bbbe9492cbc2f 199-201,208-210
+  s_5a0ef0620787ab::t_6b26eadfe85701 212-214
+skills/sample-code-execution/SKILL.md
+  s_5a0ef0620787ab::t_f4b7959831ebd7 1-46
+CHANGELOG.md
+  s_5a0ef0620787ab::t_e1095b676bb6ef 22-26
+skills/sample-code-execution/references/prerequisite-assessment.md
+  s_5a0ef0620787ab::t_d3ecb4665819e8 107
+  s_5a0ef0620787ab::t_1b336c553946bc 104-106
+  s_5a0ef0620787ab::t_eac5eb47860c2d 108-110
+skills/sample-code-execution/references/app-to-app-voice-javascript.md
+  s_5a0ef0620787ab::t_bd9e4497dd422b 56
+  s_5a0ef0620787ab::t_dd47cc3af13e92 1-55,57-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7c4a207ae2d6708f5bf31f8d0fb544b8b0ab31b0",
+  "prompts": {},
+  "sessions": {
+    "s_5a0ef0620787ab": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_20323e9e-7784-40e2-ad0f-fa808840d4ff",
+        "model": "auto"
+      },
+      "human_author": "Balazs Nemeth <balazs.nemeth@vonage.com>"
+    }
+  }
+}
