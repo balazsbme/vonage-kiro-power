@@ -19,6 +19,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - `get-started` and `reports-monitoring` skills under `skills/`, replacing the steering files
 - Shared reference files in `skills/get-started/references/` (credential gate, environment variables, plugin overview), replacing the `POWER.md` body
 - "Migrating from the Kiro power" section in `README.md`
+- `sample-code-execution` Skill for safely assessing, preparing, running, demonstrating, verifying, and troubleshooting published Vonage samples
+- Voice-capable application creation and `update-application-voice-webhooks` MCP support
+- `create-client-sdk-user`, `list-client-sdk-users`, and `delete-client-sdk-user` MCP support
+- `generate-client-sdk-user-jwt` MCP support for short-lived Client SDK user JWTs
+- `get-balance` compatibility MCP alias while preserving the existing amount-only balance response
 
 ### Changed
 

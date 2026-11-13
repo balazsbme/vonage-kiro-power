@@ -16,6 +16,7 @@ An [Agent Plugin](https://github.com/agentplugins/agent-plugins-spec/blob/main/s
 - [Installation](#installation)
 - [Configuration](#configuration)
 - [Workflows](#workflows)
+  - [Sample Code Execution](#sample-code-execution)
 - [Available Tools](#available-tools)
 - [Documentation](#documentation)
 - [Contributing](#contributing)
@@ -52,8 +53,14 @@ The plugin follows the Agent Plugins 1.0.0 layout:
     │       ├── credential-gate.md
     │       ├── environment-variables.md
     │       └── overview.md
-    └── reports-monitoring/
-        └── SKILL.md
+    ├── reports-monitoring/
+    │   └── SKILL.md
+    └── sample-code-execution/
+        ├── SKILL.md
+        └── references/
+            ├── prerequisite-assessment.md
+            ├── app-to-app-voice-javascript.md
+            └── error-recovery-and-report.md
 ```
 
 ---
@@ -168,6 +175,29 @@ Pulls activity records, visualizes data, and checks account balance.
 2. Filters by channel, destination number, status, or direction
 3. Generates charts to visualize message volume, delivery rates, and channel distribution
 4. Reports your current account balance with optional low-balance warnings
+
+### Sample Code Execution
+
+The [`sample-code-execution` Skill](skills/sample-code-execution/SKILL.md) safely assesses, prepares, runs, demonstrates, verifies, and troubleshoots a published Vonage or Vonage Community sample application. It starts with a generic assessment and uses the App-to-App Voice JavaScript sample as its initial profile. That profile defaults to `user-performs-actions/agent-verifies`: the user authenticates Alice and Bob in their browsers, places the Alice-to-Bob call, and answers it as Bob while the agent verifies safe evidence.
+
+**Trigger phrases:** "Run a Vonage sample", "Demonstrate a Vonage sample", "Verify a Vonage sample", and "Troubleshoot a Vonage sample".
+
+**Prerequisites:** Configure Vonage credentials, select a published sample and its documentation, and have the required local runtime, package manager, SDK tooling, and, when public HTTPS is needed, `cloudflared` or `ngrok` already available. The Skill checks these requirements without installing, updating, or upgrading them. It does not use Dashboard-manual or CLI fallback for setup.
+
+**MCP tools for this workflow:**
+
+| Need | Tool |
+|---|---|
+| Credential and charge-risk gate | `get-balance` |
+| Voice application creation and webhook updates | `create-application`, `update-application-voice-webhooks` |
+| Client SDK user lifecycle | `create-client-sdk-user`, `list-client-sdk-users`, `delete-client-sdk-user` |
+| Client SDK authentication | `generate-client-sdk-user-jwt` |
+| Activity evidence | `get-records-report` |
+| Documentation and SDK guidance | `vonage-docs` |
+
+**Safety and confirmation limits:** Before every execution action, the Skill calls `get-balance`. It records and shows only the API-returned balance amount, never infers or displays a currency, and treats a material missing-currency decision as an Open Question that blocks the dependent action. It requires separate explicit confirmation before a chargeable action, number purchase, long-lived application or webhook change, or temporary local MCP override. The App-to-App Voice path needs no purchased number, but its call can be chargeable. The Skill protects JWTs, application private keys, API credentials, tunnel credentials, and authorization data from logs, evidence, and reports.
+
+**Temporary local MCP override:** Only when the released `vonage-api` package lacks a required tool and an existing local build is available, the Skill may propose a replacement in the active agent client's local MCP settings. It shows the setting and replacement, obtains explicit confirmation, limits the change to the current local demonstration, and restores `npx -y @vonage/vonage-mcp-server-api-bindings` before reloading the MCP server. It never changes this repository's shipped [`mcp.json`](mcp.json).
 
 ---
 
