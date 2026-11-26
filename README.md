@@ -91,6 +91,8 @@ The plugin follows the Agent Plugins 1.0.0 layout:
 
 ---
 
+## Configuration
+
 ### Required for all workflows
 
 | Variable | Description | Where to find |

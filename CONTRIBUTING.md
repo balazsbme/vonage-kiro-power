@@ -38,7 +38,7 @@ This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.
 
 ## Reporting Bugs
 
-Before opening a bug report, check the existing [issues](../../issues) to avoid duplicates.
+Before opening a bug report, check the existing [issues](https://github.com/Vonage/vonage-kiro-power/issues) to avoid duplicates.
 
 When filing an issue, include:
 
@@ -175,4 +175,4 @@ Follow the [Conventional Commits](https://www.conventionalcommits.org/) specific
 
 ## Questions?
 
-Open an issue or start a [GitHub Discussion](../../discussions). We are happy to help.
+Open an [issue](https://github.com/Vonage/vonage-kiro-power/issues). We are happy to help.
