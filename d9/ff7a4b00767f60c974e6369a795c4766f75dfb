@@ -1,0 +1,19 @@
+CONTRIBUTING.md
+  s_5d1c9b9c6e82a5::t_0cfa083280397e 41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d9ff7a4b00767f60c974e6369a795c4766f75dfb",
+  "prompts": {},
+  "sessions": {
+    "s_5d1c9b9c6e82a5": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_fb0c4050-05f5-4338-a57a-b32af635c079",
+        "model": "auto"
+      },
+      "human_author": "Balazs Nemeth <balazs.nemeth@vonage.com>"
+    }
+  }
+}

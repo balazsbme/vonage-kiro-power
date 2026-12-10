@@ -1,0 +1,16 @@
+.env.example
+  h_1dadfcb62c121b 1-2
+README.md
+  h_1dadfcb62c121b 78,80-82,89,132,134,136,138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6a33453ac8639edcb4b81c70469ea28cdbe2e441",
+  "prompts": {},
+  "humans": {
+    "h_1dadfcb62c121b": {
+      "author": "Balazs Nemeth <balazs.nemeth@vonage.com>"
+    }
+  }
+}
