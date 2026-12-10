@@ -18,6 +18,7 @@ plugin.json
   s_8043784a3ac1c4::t_c49efee964530f 1-24
 skills/get-started/references/environment-variables.md
   s_8043784a3ac1c4::t_ac5885a834e2aa 1-16,31-38
+  s_d8fc5755dcd102::t_f47cd79eadf342 17-30
 skills/get-started/references/credential-gate.md
   s_8043784a3ac1c4::t_888c6ba027295b 1-29
 .github/ISSUE_TEMPLATE/bug_report.md
@@ -45,6 +46,14 @@ CONTRIBUTING.md
       "agent_id": {
         "tool": "kiro",
         "id": "sess_91e3d166-a116-423f-bbef-6b65619b9da9",
+        "model": "auto"
+      },
+      "human_author": "Balazs Nemeth <balazs.nemeth@vonage.com>"
+    },
+    "s_d8fc5755dcd102": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_c2462a96-dea7-4c1b-99ef-19331ccac2ef",
         "model": "auto"
       },
       "human_author": "Balazs Nemeth <balazs.nemeth@vonage.com>"
